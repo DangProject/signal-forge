@@ -1,0 +1,26 @@
+{
+  "name": "signal-forge",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Echo360-aligned learning roadmap: YouTube + live-stream platform exercising Node/Python/Go, k8s, AWS, Terraform, observability, and SRE practices.",
+  "packageManager": "pnpm@11.2.2",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=11.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,json,md,yml,yaml}\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "prettier": "^3.4.0",
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.0"
+  }
+}

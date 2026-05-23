@@ -1,0 +1,4 @@
+{
+  "extends": "@signal-forge/tsconfig/node.json",
+  "include": ["src/**/*"]
+}
